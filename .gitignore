@@ -1,0 +1,33 @@
+# --- Сборка ---
+dist/
+
+# --- Портативные инструменты ---
+# Скачиваются пользователем отдельно (большие бинарники и свои лицензии:
+# sqlmap — GPL, k6 — AGPL и т.д.). Не храним в репозитории.
+tools/
+
+# --- Резервные копии и временные файлы ---
+backup-*/
+*.log
+*.pid
+*.tmp
+
+# --- Запись трафика и локальный вывод сканов ---
+*.pcapng
+*.pcap
+zap-audit-*.html
+report*.html
+report*.json
+check*.html
+check*.json
+test-target/*.html
+test-target/*.json
+
+# --- Конфиг с возможными ключами (NVD и т.п.) ---
+config.json
+
+# --- Прочее ОС/редакторы ---
+Thumbs.db
+desktop.ini
+.vs/
+*.user
